@@ -5,7 +5,8 @@ import './index.css';
 
 // import App from './Test/App'
 // import App from './React/App';
-import App from './WorkCard/App';
+// import App from './WorkCard/App';
+import App from './scrimbaChallenge/Travel_Journal';
 
 
 
